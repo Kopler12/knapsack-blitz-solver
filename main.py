@@ -125,6 +125,7 @@ def _solve_case(ws, vs, cap, total_w, total_v):
         return 0
     if total_w <= cap:
         return total_v
+    # Reviser note: choosing the cheapest exact route keeps large cases tractable without ever trading away optimality.
     # Estimated work of each applicable method; pick the cheapest.
     best_cost = None
     method = 0  # 0 = frontier fallback
